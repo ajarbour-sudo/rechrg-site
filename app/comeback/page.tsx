@@ -516,8 +516,8 @@ export default function ComebackPage() {
             <div className="founders">
               <div className="founder">
                 <p>
-                  I'm Adam Arbour, an NCAA Division I softball coach at the University of Alabama. I know the demands of
-                  this job because I'm living them.
+                  I'm Adam Arbour, an NCAA Division I softball coach. I know the demands of this job because I'm living
+                  them.
                 </p>
               </div>
               <div className="founder">
@@ -531,7 +531,6 @@ export default function ComebackPage() {
               We understand the schedule. We understand the demands. And we understand how easy it is to put yourself
               last when your job is developing everyone else. That's why we built RECHRG.
             </p>
-            <p className="fine">RECHRG is an independent business and is not affiliated with or endorsed by the University of Alabama.</p>
           </div>
         </section>
 
