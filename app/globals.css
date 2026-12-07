@@ -1260,3 +1260,70 @@ h3 {
 .footer-small a:hover {
   color: var(--lime);
 }
+
+/* ---------- investment list ---------- */
+
+.price-list {
+  margin-bottom: 32px;
+}
+.price-list li {
+  font-size: 0.95em;
+  color: var(--white);
+}
+.method .sec-head > .lead:first-of-type {
+  color: var(--muted);
+  margin-bottom: 40px;
+}
+
+/* ---------- FAQ ---------- */
+
+.faq {
+  border-top: 1px solid var(--line);
+}
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 0;
+  font-family: var(--display);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(21px, 2.2vw, 26px);
+  line-height: 1.15;
+  color: var(--white);
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary::after {
+  content: "+";
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid var(--lime);
+  color: var(--lime);
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  line-height: 1;
+}
+.faq-item[open] summary::after {
+  content: "–";
+  background: var(--lime);
+  color: #000;
+}
+.faq-item summary:hover {
+  color: var(--lime);
+}
+.faq-item p {
+  margin: 0 0 24px;
+  color: #dedede;
+  max-width: 640px;
+}

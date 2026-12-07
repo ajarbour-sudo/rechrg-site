@@ -193,18 +193,21 @@ export default function ComebackPage() {
           </div>
         </section>
 
-        {/* ============ THE PROMISE ============ */}
+        {/* ============ PROMISE + PERFORMANCE TEAM ============ */}
         <section className="sec">
           <div className="wrap narrow">
             <Eyebrow>The promise</Eyebrow>
-            <h2 className="scoreboard">The 15–20 lbs is the scoreboard. The real win is:</h2>
-            <ul className="checks">
-              <li>Waking up with energy.</li>
-              <li>Feeling comfortable in your own body.</li>
-              <li>Walking into practice physically capable.</li>
-              <li>Having something left in the tank when you get home.</li>
-              <li>Keeping the results through every season after this one.</li>
+            <h2>For the next 90 days, you have a performance team.</h2>
+            <p className="lead">
+              The 15–20 lbs is the scoreboard. The real win is waking up with energy, walking into practice physically
+              capable and having something left in the tank when you get home.
+            </p>
+            <ul className="someone">
+              <li>Someone building your training plan.</li>
+              <li>Someone reviewing your progress every week.</li>
+              <li>Someone adjusting when the season gets demanding.</li>
             </ul>
+            <p className="kicker">For 90 days, you get to be the person receiving the coaching.</p>
             <p className="fine">
               The 15–20 lb target is for coaches who have that much to lose. We set an appropriate, measurable goal
               together before you start.
@@ -236,26 +239,16 @@ export default function ComebackPage() {
           </div>
         </section>
 
-        {/* ============ WHY THIS IS DIFFERENT ============ */}
-        <section className="sec">
-          <div className="wrap narrow">
-            <Eyebrow>Why this is different</Eyebrow>
-            <p className="statement">Most fitness programs assume a predictable schedule.</p>
-            <p className="lead">
-              Coaching isn't predictable: early mornings, late nights, recruiting trips, competition weekends, team
-              meals and stretches of the year when your schedule isn't yours.
-            </p>
-            <p className="lead">
-              You don't need a program that only works when life is convenient. You need one built for the life you
-              actually live.
-            </p>
-          </div>
-        </section>
-
         {/* ============ THE AT100 METHOD ============ */}
         <section className="sec method" id="method">
           <div className="wrap">
             <div className="sec-head">
+              <Eyebrow>Why this is different</Eyebrow>
+              <p className="lead">
+                Most fitness programs assume a predictable schedule. Coaching isn't predictable: early mornings, late
+                nights, recruiting trips, competition weekends, team meals and stretches of the year when your schedule
+                isn't yours. You need a program built for the life you actually live.
+              </p>
               <h2>
                 The <span className="lime">AT100</span> Method
               </h2>
@@ -485,30 +478,6 @@ export default function ComebackPage() {
           </div>
         </section>
 
-        {/* ============ EVERYTHING INCLUDED ============ */}
-        <section className="sec sec-alt">
-          <div className="wrap">
-            <div className="sec-head">
-              <h2>Everything included in your Comeback Season</h2>
-            </div>
-            <ul className="included">
-              <li>Your personalized Scouting Report and Game Plan.</li>
-              <li>A private 1:1 kickoff session.</li>
-              <li>Individualized training and nutrition strategies.</li>
-              <li>Weekly check-ins and personalized video feedback.</li>
-              <li>A private mid-program review.</li>
-              <li>Weekday direct messaging, with replies within 24 hours.</li>
-              <li>Access to The Coaches' Room, our private coach community.</li>
-              <li>Travel, hotel and busy-week strategies.</li>
-              <li>Ongoing adjustments based on your progress.</li>
-              <li>A final Season Review and maintenance Game Plan.</li>
-            </ul>
-            <p className="center kicker narrow">
-              This isn't a course you buy and figure out alone. It's coaching: a clear plan, accountability and support.
-            </p>
-          </div>
-        </section>
-
         {/* ============ FOUNDERS ============ */}
         <section className="sec">
           <div className="wrap narrow">
@@ -610,26 +579,6 @@ export default function ComebackPage() {
             <p className="statement">Eight coaches. One comeback season.</p>
             <p className="founding-date">Starts January 5, 2027.</p>
             <p>Enrollment closes December 31, or sooner if all eight spots fill.</p>
-            <p>We're keeping this group small so every coach gets real, personal attention.</p>
-          </div>
-        </section>
-
-        {/* ============ PERFORMANCE TEAM ============ */}
-        <section className="sec sec-alt">
-          <div className="wrap narrow">
-            <h2>For the next 90 days, you have a performance team.</h2>
-            <ul className="someone">
-              <li>You have someone building your training plan.</li>
-              <li>Someone helping you navigate nutrition around your schedule.</li>
-              <li>Someone reviewing your progress every week.</li>
-              <li>Someone making adjustments when the season gets demanding.</li>
-              <li>And someone holding you accountable to the goals you've set for yourself.</li>
-            </ul>
-            <p>
-              You don't have to figure out what to do, wonder whether it's working or start over every time life gets
-              busy.
-            </p>
-            <p className="kicker">For 90 days, you get to be the person receiving the coaching.</p>
           </div>
         </section>
 
@@ -638,18 +587,29 @@ export default function ComebackPage() {
           <div className="wrap">
             <div className="price-card">
               <h2>Your investment</h2>
+              <p className="plan-label lime">Everything included in your Comeback Season:</p>
+              <ul className="checks price-list">
+                <li>Your personalized Scouting Report and Game Plan.</li>
+                <li>A private 1:1 kickoff session.</li>
+                <li>Individualized training and nutrition strategies.</li>
+                <li>Weekly check-ins and personalized video feedback.</li>
+                <li>A private mid-program review.</li>
+                <li>Weekday direct messaging, with replies within 24 hours.</li>
+                <li>Access to The Coaches' Room, our private coach community.</li>
+                <li>Travel, hotel and busy-week strategies.</li>
+                <li>Ongoing adjustments based on your progress.</li>
+                <li>A final Season Review and maintenance Game Plan.</li>
+              </ul>
               <p className="price">
                 <strong>
                   <span className="price-amt">$1,997</span> <span className="price-term">paid in full</span>
                 </strong>
               </p>
               <p className="price-alt">Or three monthly payments of $697 ($2,091 total).</p>
-              <p>
-                Your investment includes your complete 90-day Comeback Season: personalized programming, individual
-                coaching, accountability, progress tracking, ongoing adjustments and every resource you need to execute
-                your Game Plan.
-              </p>
               <p className="price-founding">This is our founding rate. Future enrollment is planned at $2,497.</p>
+              <p>
+                This isn't a course you buy and figure out alone. It's coaching: a clear plan, accountability and support.
+              </p>
               <Cta />
             </div>
           </div>
@@ -698,6 +658,51 @@ export default function ComebackPage() {
               If you want continued coaching, accountability and support, you can join Full Season, our optional
               ongoing performance membership. There's no obligation to continue.
             </p>
+          </div>
+        </section>
+
+        {/* ============ FAQ ============ */}
+        <section className="sec" id="faq">
+          <div className="wrap narrow">
+            <h2>Questions coaches ask</h2>
+            <div className="faq">
+              <details className="faq-item">
+                <summary>I'm in-season right now. Should I wait?</summary>
+                <p>No. The program is built for the hardest parts of the year. Your Game Plan is set up for in-season weeks, and it changes when your schedule does.</p>
+              </details>
+              <details className="faq-item">
+                <summary>I travel a lot for recruiting and competition. Will this still work?</summary>
+                <p>Yes. You get hotel workouts, minimum workouts for chaotic days, and a plan for team meals, restaurants and travel.</p>
+              </details>
+              <details className="faq-item">
+                <summary>Do I need a gym?</summary>
+                <p>No. Your training is built around the equipment you actually have.</p>
+              </details>
+              <details className="faq-item">
+                <summary>Do I have to count macros or follow a strict diet?</summary>
+                <p>No. There's no mandatory macro counting, no supplement stacks and no unnecessary restrictions. You get simple habits that fit a coach's day.</p>
+              </details>
+              <details className="faq-item">
+                <summary>I have an injury or a health condition. Can I still join?</summary>
+                <p>Possibly. We review health conditions, injuries and medications during screening. Where it's appropriate, we'll require medical clearance before you start.</p>
+              </details>
+              <details className="faq-item">
+                <summary>Will anyone at my program know I'm doing this?</summary>
+                <p>No. You enroll on your own, and your progress isn't shared with your employer or colleagues without your permission.</p>
+              </details>
+              <details className="faq-item">
+                <summary>Is this only for softball and baseball coaches?</summary>
+                <p>No. It's for coaches in any sport, at any level.</p>
+              </details>
+              <details className="faq-item">
+                <summary>What if I don't hit my goal?</summary>
+                <p>If you complete the agreed requirements for 90 days and haven't reached your goal, we'll keep coaching you free for up to 90 more days. The full terms are provided before you enroll.</p>
+              </details>
+              <details className="faq-item">
+                <summary>How do I sign up? Is there a sales call?</summary>
+                <p>No sales call. DM READY to @rechrghq and we'll talk it through. If it's a fit, we'll send you a private enrollment link by DM, email or text.</p>
+              </details>
+            </div>
           </div>
         </section>
 
