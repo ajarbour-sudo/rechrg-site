@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     siteName: "RECHRG",
     title: "The Comeback Season | RECHRG",
     description:
-      "Powered by the AT100 Method. Built for sports coaches. Eight founding spots.",
+      "Powered by the AT100 Method. Built for sports coaches. Eight founding spots. Enroll anytime, we start January 5th.",
   },
   twitter: { card: "summary_large_image" },
 };
@@ -96,7 +96,7 @@ export default function ComebackPage() {
               <p className="hero-powered">Powered by the AT100 Method. Built for sports coaches.</p>
               <p className="hero-spots">
                 <Battery level={4} size="sm" />
-                <span>Eight founding spots.</span>
+                <span>Eight founding spots. Enroll anytime, we start January 5th.</span>
               </p>
               <p className="disclaimer">
                 <em>
@@ -577,7 +577,8 @@ export default function ComebackPage() {
               ))}
             </div>
             <p className="statement">Eight coaches. One comeback season.</p>
-            <p>Founding spots are limited to eight coaches.</p>
+            <p className="founding-date">Enroll anytime, we start January 5th.</p>
+            <p>Founding rate available for the first 8 coaches only.</p>
           </div>
         </section>
 
@@ -605,7 +606,7 @@ export default function ComebackPage() {
                 </strong>
               </p>
               <p className="price-alt">Or three monthly payments of $697 ($2,091 total).</p>
-              <p className="price-founding">This is our founding rate. Future enrollment is planned at $2,497.</p>
+              <p className="price-founding">Founding rate available for the first 8 coaches only. Future enrollment is planned at $2,497.</p>
               <p>
                 This isn't a course you buy and figure out alone. It's coaching: a clear plan, accountability and support.
               </p>
