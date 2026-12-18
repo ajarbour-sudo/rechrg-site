@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     siteName: "RECHRG",
     title: "The Comeback Season | RECHRG",
     description:
-      "Powered by the AT100 Method. Built for sports coaches. Eight founding spots. Starting January 5, 2027.",
+      "Powered by the AT100 Method. Built for sports coaches. Eight founding spots.",
   },
   twitter: { card: "summary_large_image" },
 };
@@ -96,7 +96,7 @@ export default function ComebackPage() {
               <p className="hero-powered">Powered by the AT100 Method. Built for sports coaches.</p>
               <p className="hero-spots">
                 <Battery level={4} size="sm" />
-                <span>Eight founding spots. Starting January 5, 2027.</span>
+                <span>Eight founding spots.</span>
               </p>
               <p className="disclaimer">
                 <em>
@@ -577,7 +577,6 @@ export default function ComebackPage() {
               ))}
             </div>
             <p className="statement">Eight coaches. One comeback season.</p>
-            <p className="founding-date">Starts January 5, 2027.</p>
             <p>Enrollment closes December 31, or sooner if all eight spots fill.</p>
           </div>
         </section>
