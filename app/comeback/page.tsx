@@ -161,6 +161,9 @@ export default function ComebackPage() {
               Then COVID hit. Add a new coaching role and the drive to win, and nearly all my time went to my athletes
               and my job.
             </p>
+            <figure className="photo photo-story">
+              <img src="/photos/adam-coach.jpg" alt="Adam on the field during practice" width={760} height={1177} loading="lazy" />
+            </figure>
             <p>
               I kept saying, "When the season ends, I'll do 75 Hard," or "Winter break is when I'll set my habits." It
               would last a couple of weeks. Then my attention went back to the team. Every time.
@@ -249,6 +252,9 @@ export default function ComebackPage() {
                 nights, recruiting trips, competition weekends, team meals and stretches of the year when your schedule
                 isn't yours. You need a program built for the life you actually live.
               </p>
+              <figure className="photo photo-travel">
+                <img src="/photos/travel.jpg" alt="Adam and Oriana with their bags beside a plane before a team trip" width={1200} height={1135} loading="lazy" />
+              </figure>
               <h2>
                 The <span className="lime">AT100</span> Method
               </h2>
@@ -484,12 +490,14 @@ export default function ComebackPage() {
             <h2>Built by people who understand coaching</h2>
             <div className="founders">
               <div className="founder">
+                <img src="/photos/adam.jpg" alt="Adam Arbour outdoors with his dog" width={900} height={1110} loading="lazy" />
                 <p>
                   I'm Adam Arbour, an NCAA Division I softball coach. I know the demands of this job because I'm living
                   them.
                 </p>
               </div>
               <div className="founder">
+                <img src="/photos/oriana.jpg" alt="Coach Oriana in her training gym" width={900} height={1200} loading="lazy" />
                 <p>
                   My wife, Oriana, is a certified personal trainer and functional strength coach. She designs the
                   training behind every track and oversees the program's physical methodology.
@@ -709,6 +717,9 @@ export default function ComebackPage() {
         {/* ============ CLOSE ============ */}
         <section className="sec close" id="ready">
           <div className="wrap narrow center">
+            <figure className="photo photo-couple">
+              <img src="/photos/couple.jpg" alt="Adam and Oriana together" width={1400} height={1288} loading="lazy" />
+            </figure>
             <h2>Ready for your own comeback season?</h2>
             <div className="close-lines">
               <p>You don't have to wait for a less demanding season of life.</p>

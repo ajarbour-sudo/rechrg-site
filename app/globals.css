@@ -1327,3 +1327,52 @@ h3 {
   color: #dedede;
   max-width: 640px;
 }
+
+/* ---------- photos ---------- */
+
+.photo {
+  margin: 40px auto;
+}
+.photo img {
+  width: 100%;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  object-fit: cover;
+}
+.photo-story {
+  max-width: 440px;
+}
+.photo-story img {
+  aspect-ratio: 4 / 5;
+  object-position: 50% 15%;
+  border-bottom: 4px solid var(--lime);
+}
+.photo-travel {
+  max-width: 760px;
+  margin: 8px 0 48px;
+}
+.photo-travel img {
+  aspect-ratio: 16 / 10;
+  object-position: 50% 40%;
+}
+.photo-couple {
+  max-width: 520px;
+  margin: 0 auto 48px;
+}
+.photo-couple img {
+  aspect-ratio: 4 / 3;
+  object-position: 50% 45%;
+  border: 2px solid var(--lime);
+}
+.founder img {
+  width: calc(100% + 48px);
+  max-width: none;
+  margin: -24px -24px 20px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 20%;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+.founder {
+  overflow: hidden;
+}
