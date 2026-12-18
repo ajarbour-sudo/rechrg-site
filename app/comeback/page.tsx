@@ -577,7 +577,7 @@ export default function ComebackPage() {
               ))}
             </div>
             <p className="statement">Eight coaches. One comeback season.</p>
-            <p>Enrollment closes December 31, or sooner if all eight spots fill.</p>
+            <p>Founding spots are limited to eight coaches.</p>
           </div>
         </section>
 
